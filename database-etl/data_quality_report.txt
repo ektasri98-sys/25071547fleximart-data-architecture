@@ -1,0 +1,19 @@
+ETL Task 1.1 – Data Quality Report
+
+Customers Dataset:
+- Records processed: 26
+- Duplicate records removed: 1
+- Missing emails handled: 5
+- Final records after cleaning: 25
+
+Products Dataset:
+- Records processed: 20
+- Missing prices handled: 3
+- Missing stock values handled: 1
+- Final records after cleaning: 20
+
+Sales Dataset:
+- Records processed: 41
+- Duplicate transactions removed: 1
+- Records removed due to missing customer/product IDs: 6
+- Final records after cleaning: 35
